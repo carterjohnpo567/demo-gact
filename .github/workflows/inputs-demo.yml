@@ -1,7 +1,7 @@
 
 name: inputs0demo
 
-on:
+o:
   workflow_dispatch:
     inputs:
       environment:
