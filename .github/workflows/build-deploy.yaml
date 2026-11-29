@@ -1,0 +1,19 @@
+  name: Build & deploy
+  on: 
+    pull_request:
+      types: 
+        - opened
+        - synchronize
+  jobs:
+    build:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Build step
+          run: echo "Building the application".
+
+    deploy:
+      runs-on: ubuntu-latest
+      needs: build
+      steps:
+        - name: Deploy app
+          run: echo "Deploying the app"
