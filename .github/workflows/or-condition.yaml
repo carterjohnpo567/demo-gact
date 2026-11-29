@@ -1,5 +1,5 @@
   name: Or Condition Demo
-  on: push
+  o: push
   jobs:
     demo:
       runs-on: ubuntu-latest
