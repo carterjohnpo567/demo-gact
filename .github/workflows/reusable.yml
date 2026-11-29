@@ -1,16 +1,19 @@
+
 name: Reusable workflow
-on: 
-    workflow_call: 
-        inputs: 
-            name: 
-                description: Enter the name
-                required: true
-                type: string
-jobs: 
-    greeting:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Greeting step
-              run: echo "Hi ${{ inputs.name }}Welcome to reusable workflow"
 
+on:
+  workflow_call:
+    inputs:
+      username:
+        description: GitHub username received from caller
+        required: true
+        type: string
 
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Display dynamic username
+        run: |
+          echo "Received username: ${{ inputs.username }}"
+          echo "Hi ${{ inputs.username }}, welcome to reusable workflow!"

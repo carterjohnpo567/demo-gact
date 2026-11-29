@@ -1,8 +1,10 @@
-name: call reusable workflow
+
+name: Call reusable workflow
+
 on: push
 
-jobs: 
-    call-greeting:
-        uses: ./.github/workflows/reusable.yml
-        with: 
-            name: "John babu"
+jobs:
+  call-greeting:
+    uses: ./.github/workflows/reusable.yml
+    with:
+      username: ${{ github.actor }}
