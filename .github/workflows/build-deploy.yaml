@@ -1,4 +1,4 @@
-  name: Build & deploy pr Demo
+  name: Build & deploy pr Demok
   on: 
     push:
       branches:
