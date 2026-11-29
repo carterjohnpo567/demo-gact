@@ -1,5 +1,5 @@
   name: If Demo
-  on:
+  o:
     push:
       branches:
         - main
