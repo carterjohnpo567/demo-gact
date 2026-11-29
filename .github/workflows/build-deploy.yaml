@@ -18,7 +18,6 @@
     deploy:
       runs-on: ubuntu-latest
       if: github.event_name == 'push' && github.ref_name == 'main'
-      needs: build
       steps:
         - name: Deploy app
           run: echo "Deploying the app"
