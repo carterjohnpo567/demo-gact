@@ -1,5 +1,5 @@
   name: context varaible demo
-  on: push
+  o: push
   jobs:
     context-demo:
       runs-on: ubuntu-latest
